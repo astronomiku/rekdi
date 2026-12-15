@@ -3416,7 +3416,7 @@ nav{
 
         <div class="find-card">
           <p>5713 Pagulayan<br>Poblacion, Makati City<br>1210 Metro Manila</p>
-          <p>Open Tuesday to Sunday<br>6PM – 1AM</p>
+          <p>Open Tuesday to Sunday<br><span id="rekdiOpeningHours">6PM – 1AM</span></p>
           <p>Reservations via text only<br><a href="sms:+639524874653">+63 952 487 4653</a></p>
         <div class="social-links">
 
@@ -3734,6 +3734,22 @@ p.parentNode.insertBefore(m,p)
 }(document,"script","https://chimpstatic.com/mcjs-connected/js/users/41f88b58f9735ee8049dff43b/8e63a4e3a4e208b88ac12250f.js");
 </script>
 
+<script>
+function updateRekdiOpeningHours(){
+  if(Date.now() < Date.parse("2026-12-16T00:00:00+08:00")){
+    return;
+  }
+
+  document.getElementById("rekdiOpeningHours").textContent = "10AM – 1AM";
+  const restaurantData = document.querySelector('script[type="application/ld+json"]');
+  const restaurant = JSON.parse(restaurantData.textContent);
+  restaurant.openingHours = "Tu-Su 10:00-01:00";
+  restaurantData.textContent = JSON.stringify(restaurant);
+}
+
+updateRekdiOpeningHours();
+setInterval(updateRekdiOpeningHours, 60000);
+</script>
 </body>
 </html>
 ```
