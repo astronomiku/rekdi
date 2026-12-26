@@ -2680,8 +2680,7 @@ nav{
   <div class="nav-links">
   <a href="#hero">Home</a>
   <a href="#menu">REKDI Menu</a>
-  <a href="#cafe">YGY Cafe</a>
- <a href="#events">Events</a>
+  <a href="#cafe">YGY Cafe/Bar</a>
   <a href="#story">About Us</a>
   <a href="#find">Find Rekdi</a>
 </div>
@@ -2818,48 +2817,6 @@ nav{
 </div>
 </div>
 </div>
-</section>
-
-<section class="events-section" id="events">
-
-  <div class="events-wrap">
-
-    <div class="events-left">
-
-      <div class="events-title-block">
-        <h2 class="section-title events-heading">
-          <span class="events-heading-line">
-            <span class="events-heading-word">What's</span>
-            <img src="assets/braincrowndoodle.png" alt="" class="events-brain-stamp">
-          </span>
-          <span class="events-heading-line">Happening</span>
-        </h2>
-      </div>
-
-      <div class="section-title-tag">
-        Film screenings. Collaborations. Tastings. Other bad ideas.
-      </div>
-
-      <div class="event-calendar">
-
-        <div class="month-tabs">
-          <span class="month-tab active" id="currentMonthLabel"></span>
-        </div>
-
-        <div class="month-panel active" id="currentMonthPanel">
-          <div class="calendar-days">
-            <span>MO</span><span>TU</span><span>WE</span><span>TH</span><span>FR</span><span>SA</span><span>SU</span>
-          </div>
-
-          <div class="calendar-grid" id="currentMonthGrid"></div>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
 </section>
 
  <section id="bar-transition" class="transition-section">
@@ -3265,104 +3222,6 @@ window.addEventListener("scroll", () => {
 });
 </script>
 
-  <script>
-const eventListings = [
-  {
-    date:"2026-07-05",
-    title:"Komedi at Rekdi",
-    details:[
-      "Alex Calleja + guests",
-      "2 shows — 5:30 PM & 8:30 PM",
-      "Door charge: ₱1,000 + ₱1,000 min. consumable"
-    ]
-  }
-];
-
-function getDateKey(date){
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const day = String(date.getDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
-}
-
-function renderCurrentMonthCalendar(){
-  const monthLabel = document.getElementById("currentMonthLabel");
-  const calendarGrid = document.getElementById("currentMonthGrid");
-  const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const year = now.getFullYear();
-  const month = now.getMonth();
-  const monthName = now.toLocaleString("en", { month:"long" });
-  const firstDay = new Date(year, month, 1);
-  const daysInMonth = new Date(year, month + 1, 0).getDate();
-  const mondayOffset = (firstDay.getDay() + 6) % 7;
-  const eventsByDate = eventListings.reduce((events, event) => {
-    events[event.date] = event;
-    return events;
-  }, {});
-
-  monthLabel.textContent = monthName;
-  calendarGrid.innerHTML = "";
-
-  for(let i = 0; i < mondayOffset; i += 1){
-    calendarGrid.appendChild(document.createElement("span"));
-  }
-
-  for(let day = 1; day <= daysInMonth; day += 1){
-    const date = new Date(year, month, day);
-    const dateKey = getDateKey(date);
-    const event = eventsByDate[dateKey];
-
-    if(!event){
-      const dayCell = document.createElement("span");
-      dayCell.textContent = day;
-      calendarGrid.appendChild(dayCell);
-      continue;
-    }
-
-    const eventButton = document.createElement("button");
-    eventButton.className = date < today ? "event-day past" : "event-day upcoming";
-    eventButton.type = "button";
-    eventButton.textContent = day;
-
-    const popover = document.createElement("div");
-    popover.className = "event-popover";
-
-    const title = document.createElement("strong");
-    title.textContent = event.title;
-    popover.appendChild(title);
-
-    event.details.forEach(detail => {
-      const paragraph = document.createElement("p");
-      paragraph.textContent = detail;
-      popover.appendChild(paragraph);
-    });
-
-    eventButton.appendChild(popover);
-    calendarGrid.appendChild(eventButton);
-  }
-
-  document.querySelectorAll(".event-day").forEach(day => {
-    day.addEventListener("click", function(e){
-      e.stopPropagation();
-
-      document.querySelectorAll(".event-day").forEach(item => {
-        if(item !== this){
-          item.classList.remove("active");
-        }
-      });
-
-      this.classList.toggle("active");
-    });
-  });
-}
-
-renderCurrentMonthCalendar();
-
-document.addEventListener("click", function(){
-  document.querySelectorAll(".event-day").forEach(day => day.classList.remove("active"));
-});
-</script>
 <script>
 const announcementModal = document.getElementById("announcementModal");
 const closeAnnouncement = document.getElementById("closeAnnouncement");
