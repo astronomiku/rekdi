@@ -2633,6 +2633,13 @@ nav{
 .public-menu-group ul{list-style:none;padding:0;margin:0}
 .public-menu-group li{padding:.45rem 0;border-bottom:1px solid currentColor;overflow-wrap:anywhere}
 .public-menu-options{display:block;font-size:.85em;margin-top:.2rem}
+.rekdi-menu-switcher{position:relative;z-index:3;text-align:center}
+.rekdi-menu-choice{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.rekdi-menu-tab{display:inline-block;margin:.25rem;padding:.65rem 1.25rem;border:2px solid currentColor;border-radius:999px;cursor:pointer;font-weight:700}
+.rekdi-menu-choice:checked + .rekdi-menu-tab{background:#24201d;color:#fff;border-color:#24201d}
+.rekdi-menu-choice:focus-visible + .rekdi-menu-tab{outline:3px solid currentColor;outline-offset:3px}
+#rekdi-lunch:checked ~ #rekdi-dinner-panel,
+#rekdi-dinner:checked ~ #rekdi-lunch-panel{display:none}
 </style>
   
 </head>
@@ -2722,8 +2729,12 @@ nav{
       </div>
     </div>
 
-<h3 class="section-title-wrap">Lunch Menu</h3>
-<div class="public-menu-grid">
+<div class="rekdi-menu-switcher" role="group" aria-label="REKDI menu service period">
+<input class="rekdi-menu-choice" type="radio" id="rekdi-lunch" name="rekdi-menu-period" aria-controls="rekdi-lunch-panel" checked>
+<label class="rekdi-menu-tab" for="rekdi-lunch">Lunch</label>
+<input class="rekdi-menu-choice" type="radio" id="rekdi-dinner" name="rekdi-menu-period" aria-controls="rekdi-dinner-panel">
+<label class="rekdi-menu-tab" for="rekdi-dinner">Dinner</label>
+<div class="public-menu-grid" id="rekdi-lunch-panel" role="region" aria-label="Lunch menu">
 <div class="public-menu-group">
 <h4>Starches</h4>
 <ul><li>Dandan Noodles</li>
@@ -2754,8 +2765,7 @@ nav{
 <li>Chicken Liver</li></ul>
 </div>
 </div>
-<h3 class="section-title-wrap">Dinner Menu</h3>
-<div class="public-menu-grid">
+<div class="public-menu-grid" id="rekdi-dinner-panel" role="region" aria-label="Dinner menu">
 <div class="public-menu-group">
 <h4>Starches</h4>
 <ul><li>Clam Tomato Pasta</li>
@@ -2800,6 +2810,7 @@ nav{
 <h4>Lunch Mains</h4>
 <ul><li>Grape Mille-feuille</li>
 <li>Banana Miso with Meringue</li></ul>
+</div>
 </div>
 </div>
 </section>
