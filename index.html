@@ -257,209 +257,6 @@ nav{
   display:block;
 }
 
-  .tsismis-btn{
-  position:fixed;
-  left:16px;
-  bottom:16px;
-  z-index:99999;
-
-  background:#ffe34d;
-  border:none;
-
-  color:#111;
-
-  font-family:"Archivo Black",sans-serif;
-  font-size:0.85rem;
-  text-transform:uppercase;
-
-  padding:12px 20px;
-
-  cursor:pointer;
-
-  clip-path:polygon(10px 0%,100% 0%,100% calc(100% - 10px),calc(100% - 10px) 100%,0% 100%,0% 10px);
-}
-
-.tsismis-btn:hover{
-  opacity:0.85;
-}
-
-.tsismis-modal{
-  display:none;
-
-  position:fixed;
-  inset:0;
-  z-index:100000;
-
-  background:rgba(0,0,0,0.5);
-
-  align-items:flex-end;
-  justify-content:center;
-
-  padding:0;
-}
-
-.tsismis-modal.show{
-  display:flex;
-}
-
-.tsismis-box{
-  position:relative;
-
-  width:100%;
-  max-width:540px;
-
-  background:#f2c4b0;
-  border:none;
-
-  padding:36px 32px 48px;
-
-  color:#3a1a0a;
-
-  border-radius:60vw 60vw 0 0;
-}
-
-.tsismis-box::before{
-  display:none;
-}
-
-.tsismis-logo{
-  display:block;
-  width:70px;
-  height:70px;
-  object-fit:contain;
-  margin:0 auto 16px;
-}
-
-.tsismis-box h2{
-  position:relative;
-  z-index:2;
-
-  font-family:"Archivo Black",sans-serif;
-  font-size:clamp(1.6rem,6vw,2.4rem);
-  line-height:1;
-  letter-spacing:-0.02em;
-  text-transform:uppercase;
-
-  margin:0 0 14px;
-
-  color:#3a1a0a;
-
-  text-align:center;
-}
-
-.tsismis-box p{
-  position:relative;
-  z-index:2;
-
-  font-family:"Special Elite",monospace;
-  font-size:0.95rem;
-  font-weight:400;
-  line-height:1.5;
-  margin-bottom:20px;
-
-  color:#3a1a0a;
-
-  text-align:center;
-}
-
-.tsismis-close{
-  position:absolute;
-  top:16px;
-  right:16px;
-  z-index:3;
-
-  width:36px;
-  height:36px;
-
-  background:#fff;
-  border:none;
-  border-radius:50%;
-
-  font-size:1.1rem;
-  line-height:1;
-
-  color:#3a1a0a;
-
-  cursor:pointer;
-
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-
-.tsismis-form{
-  position:relative;
-  z-index:2;
-
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  gap:10px;
-}
-
-.tsismis-form input{
-  width:80%;
-  padding:11px 18px;
-
-  border:2px solid #3a1a0a;
-  border-radius:999px;
-
-  background:#fff;
-
-  font-family:"Special Elite", monospace;
-  font-size:0.9rem;
-
-  color:#3a1a0a;
-  box-sizing:border-box;
-  text-align:center;
-}
-
-.tsismis-form button[type="submit"]{
-  background:#e07820;
-  color:#fff;
-
-  border:none;
-
-  padding:12px 28px;
-
-  font-family:"Archivo Black",sans-serif;
-  font-size:0.85rem;
-  text-transform:uppercase;
-  letter-spacing:0.05em;
-
-  cursor:pointer;
-
-  clip-path:polygon(10px 0%,100% 0%,100% calc(100% - 10px),calc(100% - 10px) 100%,0% 100%,0% 10px);
-}
-
-.tsismis-no{
-  position:relative;
-  z-index:2;
-
-  background:none;
-  color:#3a1a0a;
-
-  border:none;
-
-  padding:6px 0;
-
-  font-family:"Archivo Black",sans-serif;
-  font-size:0.8rem;
-  text-transform:uppercase;
-  letter-spacing:0.05em;
-
-  cursor:pointer;
-
-  text-decoration:underline;
-  text-underline-offset:3px;
-}
-
-.tsismis-form button[type="submit"]:hover,
-.tsismis-no:hover,
-.tsismis-close:hover{
-  opacity:0.85;
-}
-
 .announcement-modal{
   display:none;
   position:fixed;
@@ -2593,7 +2390,6 @@ nav{
 
   /* BUTTON */
 
-.tsismis-btn,
 .reserve-btn{
   font-size:0.7rem;
   bottom:10px;
@@ -2601,24 +2397,11 @@ nav{
   line-height:1.1;
 }
 
-.tsismis-btn{
-  left:12px;
-  text-align:left;
-}
-
 .reserve-btn{
   right:12px;
   text-align:right;
 }
 
-  .tsismis-btn{
-  font-size:0;
-}
-
-.tsismis-btn::after{
-  content:"Join Tsismis Circle";
-  font-size:0.7rem;
-}
 /* MOBILE FIX — CONTINUE */
 .opening-screen{
   min-height:100svh;
@@ -2845,6 +2628,11 @@ nav{
 .rotate-none::before{
   transform:none;
 }
+.public-menu-grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.5rem 2rem;width:min(100% - 2rem,1060px);margin:0 auto;padding:1rem 0 3rem;text-align:left}
+.public-menu-group h3{margin:0 0 .65rem}
+.public-menu-group ul{list-style:none;padding:0;margin:0}
+.public-menu-group li{padding:.45rem 0;border-bottom:1px solid currentColor;overflow-wrap:anywhere}
+.public-menu-options{display:block;font-size:.85em;margin-top:.2rem}
 </style>
   
 </head>
@@ -2884,7 +2672,8 @@ nav{
 
   <div class="nav-links">
   <a href="#hero">Home</a>
-  <a href="#menu">Menu</a>
+  <a href="#menu">REKDI Menu</a>
+  <a href="#cafe">YGY Cafe</a>
  <a href="#events">Events</a>
   <a href="#story">About Us</a>
   <a href="#find">Find Rekdi</a>
@@ -2933,239 +2722,68 @@ nav{
       </div>
     </div>
 
-    <div class="menu-wall">
-
-      <div class="menu-panel">
-        <h2>Kanin + Noodles</h2>
-        <div class="price-board">
-          <div class="menu-item menu-hover-item">
-
-  <div class="menu-name">
-    Grilled Potato Pandesyosa
-  </div>
-
-  <div class="price">₱190</div>
-
-  <div class="menu-desc">
-    Chicken oil, 2pcs
-  </div>
-
-  <img
-    src="assets/pandesyosatrans.png"
-    alt=""
-    class="menu-hover-img"
-  >
-
+<div class="public-menu-grid">
+<div class="public-menu-group">
+<h3>Starches</h3>
+<ul><li>Clam Tomato Pasta</li>
+<li>Anchovy Noodles</li>
+<li>Dandan Noodles</li>
+<li>Fried Rice</li>
+<li>Pandesyosa</li>
+<li>Steamed Rice</li></ul>
 </div>
-          <div class="menu-item menu-hover-item">
-
-  <div class="menu-name">
-    Black Sesame Dandan Noodles
-  </div>
-
-  <div class="price">₱560</div>
-
-  <div class="menu-desc">
-    Scallion-ginger oil, house chili crunch, furikake
-  </div>
-
-  <img
-    src="assets/dandantrans.png"
-    alt=""
-    class="menu-hover-img"
-  >
-
+<div class="public-menu-group">
+<h3>Appetizer</h3>
+<ul><li>Kiamoy Chicken Skin</li>
+<li>Corn</li>
+<li>Grilled Baby Squid</li>
+<li>Grilled Cabbage Salad</li>
+<li>Krapao Kwek-kwek</li>
+<li>Sinuglaw Shrimp</li>
+<li>Eggplant</li>
+<li>Black Sesame Salad</li></ul>
 </div>
-          <div class="menu-item menu-hover-item">
-
-  <div class="menu-name">
-    Egg Noodles
-  </div>
-
-  <div class="price">₱580</div>
-
-  <div class="menu-desc">
-    Grilled tomato, anchovy, capers, bonito flakes
-  </div>
-
-  <img
-    src="assets/anchovytrans.png"
-    alt=""
-    class="menu-hover-img"
-  >
-
+<div class="public-menu-group">
+<h3>Mains</h3>
+<ul><li>Pork Jowl Liver</li>
+<li>Pork Kimchiniggang</li>
+<li>Beef belly banana sauce</li>
+<li>Chicken BBQ mushroom gravy</li>
+<li>Pork belly liver sauce</li>
+<li>Salmon Sriracha Butter</li>
+<li>Pampano A La Meuniere</li>
+<li>Char-Siu</li>
+<li>Chicken Thigh</li>
+<li>Diwal</li>
+<li>Grilled Shrimp Eggplant</li>
+<li>Pork Jowl</li>
+<li>Rekdi BBQ</li>
+<li>Salmon Kaffir</li>
+<li>Black Goat with Pandesyosa</li>
+<li>Bolognese Offal</li>
+<li>Alumahan Sardines</li></ul>
 </div>
-          <div class="menu-item"><div class="menu-name">Butter Fried Rice</div><div class="price">₱300</div><div class="menu-desc">Salted fish, mushroom, crumbled uga</div></div>
-          <div class="menu-item"><div class="menu-name">Steamed Rice</div><div class="price">₱105</div><div class="menu-desc">Lemongrass-infused</div></div>
-        </div>
-      </div>
-
-      <div class="menu-panel">
-        <h2>Inihaw + Ulam</h2>
-        <div class="price-board">
-          <div class="menu-item"><div class="menu-name">Grilled Tsukune</div><div class="price">₱395</div><div class="menu-desc">Coconut clam dashi soup, tofu, bilo-bilo, watermelon</div></div>
-          <div class="menu-item"><div class="menu-name">Grilled Korean Daikon</div><div class="price">₱310</div><div class="menu-desc">Apple pear sinigang, roasted seaweed, pickled labanos, tulapo</div></div>
-          <div class="menu-item"><div class="menu-name">Grilled Cabbage</div><div class="price">₱410</div><div class="menu-desc">Salted egg-caper hollandaise, green mango, crispy dilis, parmesan</div></div>
-          <div class="menu-item"><div class="menu-name">Grilled Native Corn</div><div class="price">₱385</div><div class="menu-desc">Mixed mushrooms, carrot-squash puree, Japanese mustard mascarpone</div></div>
-          <div class="menu-item"><div class="menu-name">Sinuglaw</div><div class="price">₱540</div><div class="menu-desc">Shrimp, clams, singkamas, pineapple, red-eye gravy</div></div>
-          <div class="menu-item menu-hover-item">
-
-  <div class="menu-name">
-    Grilled Baby Squid
-  </div>
-
-  <div class="price">₱545</div>
-
-  <div class="menu-desc">
-    Stracciatella, taba ng talangka caviar, nata de coco, grapes
-  </div>
-
-  <img
-    src="assets/squidstracciatrans.png"
-    alt=""
-    class="menu-hover-img"
-  >
-
+<div class="public-menu-group">
+<h3>Dessert</h3>
+<ul><li>Butter Cake</li>
+<li>Coconut Ice Cream</li></ul>
 </div>
-        </div>
-      </div>
-
-      <div class="menu-panel">
-        <h2>More Food</h2>
-        <div class="price-board">
-         <div class="menu-item menu-hover-item">
-           <div class="menu-name">Thai-style Scotch Kwek Kwek</div>
-  <div class="price">₱295</div>
-  <div class="menu-desc">
-    Red-eye gravy, vinegar dip
-  </div>
-  <img
-    src="assets/kwekwek.png"
-    alt=""
-    class="menu-hover-img">
+<div class="public-menu-group">
+<h3>Extras</h3>
+<ul><li>Chicken Thigh Sticks</li>
+<li>De gustacion</li>
+<li>Pork Jowl Sticks</li>
+<li>REKDI BBQ Stick</li></ul>
 </div>
-
-  
-          <div class="menu-item"><div class="menu-name">Kiamoy-glazed Squid Poppers</div><div class="price">₱380</div><div class="menu-desc">Sesame seeds, red-eye gravy, vinegar dip</div></div>
-          <div class="menu-item"><div class="menu-name">Grilled Pickled Baby Mackerel</div><div class="price">₱415</div><div class="menu-desc">Orange, pickled cucumber, kimchi</div></div>
-          <div class="menu-item"><div class="menu-name">Grilled Shrimp</div><div class="price">₱540</div><div class="menu-desc">Ginger XO sauce, black sesame eggplant salad</div></div>
-          <div class="menu-item"><div class="menu-name">Honey Ginger Miso Blue Marlin</div><div class="price">₱580</div><div class="menu-desc">Carrot-squash-kamote rosti okoy, curried carrot squash puree</div></div>
-          <div class="menu-item"><div class="menu-name">Grilled Chicken Thigh</div><div class="price">₱395</div><div class="menu-desc">Pineapple-cashew chili crunch, shrimp bisque, crispy alamang</div></div>
-    
-            <div class="menu-item menu-hover-item">
-
-  <div class="menu-name">
-    Grilled Pork Jowl</div>
-  <div class="price">₱435</div>
-
-  <div class="menu-desc">
-    Green mango-apple compote, yellow lentils risotto</div>
-  <img
-    src="assets/jowltrans.png"
-    alt=""
-    class="menu-hover-img"
-  >
-
-</div>
-    <div class="menu-item menu-hover-item">
-  <div class="menu-name">REKDI BBQ</div>
-  <div class="price">₱595</div>
-  <div class="menu-desc">
-    Grilled pork and beef belly, kansi onion soup, torched fontal cheese
-  </div>
-
-  <img
-    src="assets/rekdibbqtrans.png"
-    alt=""
-    class="menu-hover-img"
-  >
-</div>
-
+<div class="public-menu-group">
+<h3>Lunch Mains</h3>
+<ul><li>Quail egg with chicken skin</li>
+<li>Chicken Liver</li>
+<li>Grape Mille-feuille</li>
+<li>Banana Miso with Meringue</li></ul>
 </div>
 </div>
-
-<div class="menu-panel">
-        <h2>Dessert</h2>
-        <div class="price-board">
-          <div class="menu-item">
- <div class="menu-name crumb-link">
-  <a href="https://crumbnextdoor.com/"
-     target="_blank"
-     rel="noopener noreferrer">
-    By Crumb Next Door ↗
-  </a>
-</div>
-
-</div>
-          <div class="menu-item"><div class="menu-name">Rekdessert</div><div class="price">₱385</div><div class="menu-desc">Tinutong na munggo riz au lait, chocolate mousse dilis chip</div></div>
-          <div class="menu-item"><div class="menu-name">Coconut Ice Cream</div><div class="price">₱385</div><div class="menu-desc">Pineapple-lemongrass-ginger compote, coconut macaroon</div></div>
-        
-           <div class="menu-item menu-hover-item">
-
-  <div class="menu-name">
-    Grilled Brown Butter Cake
-  </div>
-
-  <div class="price">₱385</div>
-
-  <div class="menu-desc">
-    Kesong puti, batwan-raspberry jam
-  </div>
-
-  <img
-    src="assets/brownbutter.png"
-    alt=""
-    class="menu-hover-img"
-  >
-
-	</div>
-	        </div>
-	      </div>
-
-      <div class="menu-drinks-row">
-        <div class="menu-panel">
-          <h2>Wines</h2>
-          <div class="price-board">
-            <div class="menu-item"><div class="menu-name">De Chanceny Cremant De Loire Brut NV</div><div class="price">₱2,800</div></div>
-            <div class="menu-item"><div class="menu-name">Familia Oliveda Brut Jove NV</div><div class="price">₱2,200</div></div>
-            <div class="menu-item"><div class="menu-name">Pascal Jolivet Attitude Rosé 2021</div><div class="price">₱450 / ₱3,000</div></div>
-            <div class="menu-item"><div class="menu-name">Bread & Butter Chardonnay 2022</div><div class="price">₱500 / ₱3,400</div></div>
-            <div class="menu-item"><div class="menu-name">Map Maker Pinot Noir NZ</div><div class="price">₱400 / ₱2,500</div></div>
-            <div class="menu-item"><div class="menu-name">Clos Triguedina French Malbec 2021</div><div class="price">₱420 / ₱2,800</div></div>
-            <div class="menu-item"><div class="menu-name">Vilafonte Seriously Old Dirt Cab Sauv 2021</div><div class="price">₱450 / ₱3,200</div></div>
-            <div class="menu-item"><div class="menu-name">Gerard Bertrand Cigalus 2022</div><div class="price">₱650 / ₱4,500</div></div>
-          </div>
-        </div>
-
-        <div class="menu-drinks-stack">
-          <div class="menu-panel">
-            <h2>Beer</h2>
-            <div class="price-board">
-              <div class="menu-item"><div class="menu-name">Boondocks Brewing Strong Ale</div><div class="price">₱280</div></div>
-              <div class="menu-item"><div class="menu-name">Hoppyside Aurora Sunrise Hazy Pale Ale</div><div class="price">₱340</div></div>
-              <div class="menu-item"><div class="menu-name">Elias Hop Boi IPA</div><div class="price">₱410</div></div>
-              <div class="menu-item"><div class="menu-name">Palm Tree Abbey Saison</div><div class="price">₱420</div></div>
-              <div class="menu-item"><div class="menu-name">San Mig Light / Pale / All Malt</div><div class="price">₱140</div></div>
-              <div class="menu-item"><div class="menu-name">Cerveza Negra</div><div class="price">₱190</div></div>
-            </div>
-          </div>
-
-          <div class="menu-panel">
-            <h2>Non-Alcoholic</h2>
-            <div class="price-board">
-              <div class="menu-item"><div class="menu-name">Coke / Coke Zero / Sprite</div><div class="price">₱110</div></div>
-              <div class="menu-item"><div class="menu-name">Stanford Shaw Ginger Ale</div><div class="price">₱250</div></div>
-              <div class="menu-item"><div class="menu-name">Sparkling Water</div><div class="price">₱280</div></div>
-              <div class="menu-item"><div class="menu-name">Bottled Mineral Water</div><div class="price">₱80</div></div>
-              <div class="menu-item"><div class="menu-name">French Press Coffee</div><div class="price">₱120</div></div>
-              <div class="menu-item"><div class="menu-name">Cold Brew</div><div class="price">₱150</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-	    </div>
-	  </section>
+</section>
 
 <section class="events-section" id="events">
 
@@ -3238,53 +2856,187 @@ nav{
   <img src="assets/ygyrekdi.png" alt="Yagangyang" class="bar-logo">
 </div>
 
-  <div class="bar-menu">
-
-    <div class="bar-menu-grid">
-
-      <div>
-        <h3>Kanto Drinks</h3>
-        <div class="menu-item"><div class="menu-name">Yakult Ya Later</div><div class="price">₱380</div><div class="menu-desc">Magkeoli, rum/sake infused pandan, black sesame syrup, topped with Yakult foam</div></div>
-        <div class="menu-item"><div class="menu-name">Rekbull</div><div class="price">₱380</div><div class="menu-desc">Jameson whiskey, Giffard green apple syrup, acid-adjusted Earl Grey tea, watersalt</div></div>
-        <div class="menu-item"><div class="menu-name">Pomelo Patrol</div><div class="price">₱380</div><div class="menu-desc">Gin, pomelo, lemongrass gin, tang pomelo cordial</div></div>
-        <div class="menu-item"><div class="menu-name">Tikbalang's Kiss</div><div class="price">₱400</div><div class="menu-desc">Beer bomb, absinthe, sioktong, pale pilsen</div></div>
-        <div class="menu-item"><div class="menu-name">Jackolaman</div><div class="price">₱400</div><div class="menu-desc">Jack Daniel's, Coke, sago't gulaman, arnibal, vanilla foam topping</div></div>
-
-        <h3>The OGs — ₱550</h3>
-        <div class="menu-item"><div class="menu-name">Bourdain Negroni</div><div class="menu-desc">Mezcal, Campari, vermouth, orange peel</div></div>
-        <div class="menu-item"><div class="menu-name">Cuaron Paloma</div><div class="menu-desc">Mezcal, grapefruit soda, lemon, balut salt</div></div>
-        <div class="menu-item"><div class="menu-name">Tornatorre Gin Basil</div><div class="menu-desc">Tanqueray, cucumber syrup, basil leaves, lemon juice</div></div>
-        <div class="menu-item"><div class="menu-name">Campbell Martini</div><div class="menu-desc">Gin, dry vermouth, sumac</div></div>
-        <div class="menu-item"><div class="menu-name">Melville Whiskey Sour</div><div class="menu-desc">Bourbon, simple syrup, lemon juice, lemon slice, egg foam</div></div>
-      </div>
-
-      <div>
-        <h3>Main Characters — ₱550</h3>
-        <div class="menu-item"><div class="menu-name">Yimou</div><div class="menu-desc">Sous vide white rum, black sesame, tapuy rice wine</div></div>
-        <div class="menu-item"><div class="menu-name">Ad Castillo</div><div class="menu-desc">Mezcal infused labuyo & oolong tea, grapefruit juice, passionfruit liqueur, vermouth</div></div>
-        <div class="menu-item"><div class="menu-name">Oshima</div><div class="menu-desc">Sake, vodka, plum liqueur, nori syrup, lemon juice, wasabi</div></div>
-
-        <h3>Side Quests</h3>
-        <div class="menu-item"><div class="menu-name">Sandiya Tea</div><div class="price">₱240</div><div class="menu-desc">Tajin salt, watermelon shrub, oolong mint tea, lemon juice, Singha soda water</div></div>
-        <div class="menu-item"><div class="menu-name">Pickle Tickle</div><div class="price">₱240</div><div class="menu-desc">Cucumber & dill shrub, jalapeño brine, lemon juice, Singha soda water</div></div>
-        <div class="menu-item"><div class="menu-name">Le Petit Cacao D'Orange</div><div class="price">₱280</div><div class="menu-desc">Orange & basil cordial, lemon juice, Singha soda water, topped with tablea whipped cream with cloves</div></div>
-
-        <h3>Pica</h3>
-        <div class="menu-item"><div class="menu-name">Shakshouka</div><div class="price">₱375</div></div>
-
-        <h3>Tusok Tusok</h3>
-        <div class="menu-item"><div class="menu-name">Pork with Mushroom Duxelle</div><div class="price">₱250</div></div>
-        <div class="menu-item"><div class="menu-name">Shrimp with Cheese Pimiento</div><div class="price">₱250</div></div>
-        <div class="menu-item"><div class="menu-name">Mackerel Fish Ball</div><div class="price">₱250</div></div>
-      </div>
-
-    </div>
-
-  </div>
+  <div class="bar-menu"><h2>YGY Bar Menu</h2>
+<div class="public-menu-grid">
+<div class="public-menu-group">
+<h3>Bar Chows</h3>
+<ul><li>Shakshouka</li>
+<li>Pork &amp; Mushroom Croquette</li>
+<li>Shrimp Pimiento Croquette</li>
+<li>Tinapa Croquette</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Cocktails</h3>
+<ul><li>Ad Castillo</li>
+<li>Amaretto</li>
+<li>Bourdain Negroni</li>
+<li>Campbell Martini</li>
+<li>Cuaron Paloma</li>
+<li>Jackolaman</li>
+<li>Le Petit Cacao D Orange<span class="public-menu-options">Add Gin · Add Mezcal · Add Vodka · Add Whiskey</span></li>
+<li>Melville Whiskey Sour</li>
+<li>Off the Menu</li>
+<li>Oshima</li>
+<li>Palitaw</li>
+<li>Pickle tickle<span class="public-menu-options">Add Gin · Add Mezcal · Add Vodka · Add Whiskey</span></li>
+<li>Pomelo Patrol<span class="public-menu-options">Extra Shot · Normal</span></li>
+<li>Rekbull</li>
+<li>Sandiya Tea<span class="public-menu-options">Add Gin · Add Mezcal · Add Rum · Add Vodka · Add Whiskey</span></li>
+<li>Tikbalang’s Kiss</li>
+<li>Tornatorre Gin Basil</li>
+<li>Yakult Ya Later</li>
+<li>Yimou</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Non-Alcoholic</h3>
+<ul><li>Bottled Water</li>
+<li>Coke</li>
+<li>Coke Zero</li>
+<li>Ginger Ale</li>
+<li>Le Petit Cacao D Orange</li>
+<li>Off the Menu</li>
+<li>Pickle Tickle</li>
+<li>San Pellegrino</li>
+<li>Sandiya Tea</li>
+<li>Soda Water</li>
+<li>Sprite</li>
+<li>Sprite Zero</li>
+<li>Tonic Water</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Beers</h3>
+<ul><li>All Malt</li>
+<li>Boondocks Brewing | Strong Ale</li>
+<li>Cerveza Negra</li>
+<li>Elias | IPA</li>
+<li>Hoppyside | Pale Ale</li>
+<li>Mitchell’s Summer Saison</li>
+<li>Palm Tree Abbey | Saison</li>
+<li>San Mig Light</li>
+<li>San Mig Pale</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Wines</h3>
+<ul><li>Bread &amp; Butter | White<span class="public-menu-options">Bottle · Glass</span></li>
+<li>Clos Triguedina | Red<span class="public-menu-options">Bottle · Glass</span></li>
+<li>De Chanceny Cremant | Sparkling<span class="public-menu-options">Bottle · Glass</span></li>
+<li>Familia Oliveda | Cava<span class="public-menu-options">Bottle · Glass</span></li>
+<li>Gerard Betrand Cigalus | Red<span class="public-menu-options">Bottle · Glass</span></li>
+<li>Map Maker | Red<span class="public-menu-options">Bottle · Glass</span></li>
+<li>Pascal Jolivet Attitude | Rosé<span class="public-menu-options">Bottle · Glass</span></li>
+<li>Pascal Jolivet Attitude Pinot Noir<span class="public-menu-options">Bottle</span></li>
+<li>Villafonte Seriously Old Dirt | Red<span class="public-menu-options">Bottle · Glass</span></li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Bottles</h3>
+<ul><li>1800 Reposado</li>
+<li>Buffalo Trace</li>
+<li>Codigo blanco</li>
+<li>Espolon</li>
+<li>Jack Daniels</li>
+<li>Jameson</li>
+<li>Jose Cuervo</li>
+<li>Ketel One vodka</li>
+<li>Montelobos</li>
+<li>Tanduay Silver Rhum</li>
+<li>Tanqueray</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>On The Rocks</h3>
+<ul><li>Buffalo Trace</li>
+<li>Espolon</li>
+<li>Jameson</li>
+<li>Jameson Black Barrel</li>
+<li>Montelobos</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Sari Sari</h3>
+<ul><li>Candy 3pcs</li>
+<li>Chicharon</li>
+<li>Chips 3 For 100</li>
+<li>Cigarette Candy</li>
+<li>Dilis</li>
+<li>Fish Crackers</li>
+<li>Fish Crackers King Carp</li>
+<li>Flat Tops 3pcs</li>
+<li>Fresh Mint</li>
+<li>Gummies</li>
+<li>Happy Peanuts</li>
+<li>Jackstones</li>
+<li>Jumbo Lumpia</li>
+<li>Meringue (3)</li>
+<li>Mik Mik</li>
+<li>Mini Puto</li>
+<li>Pastillas</li>
+<li>Pastillas Cube</li>
+<li>Plastic Balloon</li>
+<li>Polvoron</li>
+<li>Small Snacks 5 For 50</li>
+<li>Squash Seeds</li>
+<li>Stik-O 3pcs</li>
+<li>Stik-O Jar</li>
+<li>Sungsung Peanuts</li>
+<li>Tex Pogs Jolen</li>
+<li>Yema</li>
+<li>Dingdong</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Shots</h3>
+<ul><li>Buffalo Trace</li>
+<li>Espolon Reposado</li>
+<li>Jack Daniels</li>
+<li>Jameson</li>
+<li>Montelobos</li>
+<li>Tanduay Silver</li>
+<li>Tanqueray</li>
+<li>Ketel One vodka</li></ul>
+</div>
+</div>
+</div>
 
   <img src="assets/lampbar.png" alt="" class="bar-corner-lamp">
 
 
+</section>
+
+<section class="menu-section" id="cafe">
+<div class="section-title-wrap"><h2 class="section-title">YGY Cafe</h2></div>
+<div class="public-menu-grid">
+<div class="public-menu-group">
+<h3>Coffee Drinks</h3>
+<ul><li>Genmaicha Iced tea</li>
+<li>Orange Passionfruit Soda</li>
+<li>Coco-bano soda juice with chia seeds</li>
+<li>Guava-cucumber soda with green guava pulp</li>
+<li>Espresso Shot (Single)</li>
+<li>Espresso Shot (Double)</li>
+<li>Americano</li>
+<li>Flat White</li>
+<li>Latte</li>
+<li>Latte (Vanilla)</li>
+<li>Latte (Caramel)</li>
+<li>Cappuccino</li>
+<li>Iced Cappuccino</li>
+<li>Irish Coffee</li>
+<li>Iced Americano</li>
+<li>Iced Latte</li>
+<li>Iced Latte (Vanilla)</li>
+<li>Iced Latte (Caramel)</li>
+<li>Malted cream Affogato</li>
+<li>Almond Pistachio Cloud Cream  (coffee)</li>
+<li>Dirty Tablea with Earl Grey Cold Foam</li>
+<li>Peanut Butter and Jelly Cold Foam</li>
+<li>Butter Beer with Malt Foam</li></ul>
+</div>
+<div class="public-menu-group">
+<h3>Pastries</h3>
+<ul><li>UFO Salmon</li>
+<li>UFO Beef</li>
+<li>UFO_Majestic Ham</li>
+<li>Cookies</li>
+<li>Kucharita polvoron</li></ul>
+</div>
+</div>
 </section>
 
 <section class="story" id="story">
@@ -3460,60 +3212,6 @@ nav{
   <a href="sms:+639524874653" class="reserve-btn">
   Reserve via Text
 </a>
-  <button class="tsismis-btn" id="openTsismis">
-  Join Rekdi's Tsismis Circle
-</button>
-
-<div class="tsismis-modal" id="tsismisModal">
-  <div class="tsismis-box">
-
-    <button class="tsismis-close" id="closeTsismis">×</button>
-
-    <img src="assets/rekdilogo.png" alt="Rekdi" class="tsismis-logo">
-
-    <h2>Join Rekdi's<br>Tsismis Circle</h2>
-
-    <p>
-      What's cooking. What's pouring. What's happening.
-      Leave your email and we'll tell you first.
-    </p>
-
-  <form
-  action="https://rekdi.us15.list-manage.com/subscribe/post?u=41f88b58f9735ee8049dff43b&amp;id=f130373d85&amp;f_id=0049bae0f0"
-  method="post"
-  target="_blank"
-  class="tsismis-form"
->
-  <input
-    type="email"
-    name="EMAIL"
-    placeholder="Your email"
-    required
-  >
-
-  <div hidden>
-    <input type="hidden" name="tags" value="2955179,2955180">
-  </div>
-
-  <div aria-hidden="true" style="position:absolute; left:-5000px;">
-    <input
-      type="text"
-      name="b_41f88b58f9735ee8049dff43b_f130373d85"
-      tabindex="-1"
-      value=""
-    >
-  </div>
-
-  <button type="submit">
-    Yes to Tsismis!
-  </button>
-    <button class="tsismis-no" id="noTsismis">
-  Pass muna
-</button>
-</form>
-
-  </div>
-</div>
 
 <div class="announcement-modal" id="announcementModal" aria-label="Announcement" role="dialog" aria-modal="true">
   <div class="announcement-box">
@@ -3660,29 +3358,6 @@ renderCurrentMonthCalendar();
 
 document.addEventListener("click", function(){
   document.querySelectorAll(".event-day").forEach(day => day.classList.remove("active"));
-});
-</script>
-  <script>
-const openTsismis = document.getElementById("openTsismis");
-const closeTsismis = document.getElementById("closeTsismis");
-    const noTsismis = document.getElementById("noTsismis");
-const tsismisModal = document.getElementById("tsismisModal");
-
-openTsismis.addEventListener("click", function(){
-  tsismisModal.classList.add("show");
-});
-
-closeTsismis.addEventListener("click", function(){
-  tsismisModal.classList.remove("show");
-});
-    noTsismis.addEventListener("click", function(){
-  tsismisModal.classList.remove("show");
-});
-
-tsismisModal.addEventListener("click", function(e){
-  if(e.target === tsismisModal){
-    tsismisModal.classList.remove("show");
-  }
 });
 </script>
 <script>
